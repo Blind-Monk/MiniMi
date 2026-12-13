@@ -2,22 +2,11 @@ import { Component, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { CATALOG_ITEMS, CatalogItem, ItemCategory } from './core/models/catalog.model';
-
-// Import 3D Games & Arcade Suite
-import { PvzComponent } from './features/games/pvz/pvz.component';
-import { TurboSpeedComponent } from './features/games/turbo-speed/turbo-speed.component';
-import { Chess3dComponent } from './features/games/chess3d/chess3d.component';
-import { CardClashComponent } from './features/games/card-clash/card-clash.component';
-import { SnakesLaddersComponent } from './features/games/snakes-ladders/snakes-ladders.component';
-import { Mario3dComponent } from './features/games/mario3d/mario3d.component';
-import { Fps3dComponent } from './features/games/fps3d/fps3d.component';
-import { Horror3dComponent } from './features/games/horror3d/horror3d.component';
-import { CitySprintComponent } from './features/games/city-sprint/city-sprint.component';
-
-import { SnakeComponent } from './features/games/snake/snake.component';
-import { Game2048Component } from './features/games/game2048/game2048.component';
-import { BlockfallComponent } from './features/games/blockfall/blockfall.component';
-import { MazeMuncherComponent } from './features/games/maze-muncher/maze-muncher.component';
+import { FrontendApiService } from './core/services/frontend-api.service';
+import { AdsenseUnitComponent } from './shared/ads/adsense-unit.component';
+import { ApiServiceTopAdComponent } from './shared/ads/api-service-top-ad.component';
+import { BlindmonkPromoComponent } from './shared/ads/blindmonk-promo.component';
+import { HiringServicesAdComponent } from './shared/ads/hiring-services-ad.component';
 
 // Import Developer & Security Tools
 import { JsonFormatterComponent } from './features/tools/json-formatter/json-formatter.component';
@@ -138,19 +127,10 @@ import { KanbanBoardComponent } from './features/tools/productivity-tools/kanban
   imports: [
     CommonModule,
     FormsModule,
-    PvzComponent,
-    TurboSpeedComponent,
-    Chess3dComponent,
-    CardClashComponent,
-    SnakesLaddersComponent,
-    Mario3dComponent,
-    Fps3dComponent,
-    Horror3dComponent,
-    CitySprintComponent,
-    SnakeComponent,
-    Game2048Component,
-    BlockfallComponent,
-    MazeMuncherComponent,
+    AdsenseUnitComponent,
+    ApiServiceTopAdComponent,
+    BlindmonkPromoComponent,
+    HiringServicesAdComponent,
     JsonFormatterComponent,
     Base64Component,
     QrGenComponent,
@@ -264,16 +244,27 @@ import { KanbanBoardComponent } from './features/tools/productivity-tools/kanban
   styleUrl: './app.css'
 })
 export class App {
-  activeCategory = signal<ItemCategory>('games');
+  private frontendApi = new FrontendApiService();
+
+  activeCategory = signal<ItemCategory>('tools');
   searchQuery = signal<string>('');
   selectedItem = signal<CatalogItem | null>(null);
-  favorites = signal<string[]>(['pvz', 'turbo-speed', 'json-formatter']);
+  favorites = signal<string[]>(['json-formatter', 'pdf-tools', 'qr-gen']);
 
   // Premium Access Modal State
   showPremiumModal = signal<boolean>(false);
   licenseKeyInput = signal<string>('');
   premiumStatus = signal<string>('');
   isPremiumActive = signal<boolean>(false);
+
+  constructor() {
+    const saved = this.frontendApi.getSavedPremiumState();
+    if (saved?.active) {
+      this.isPremiumActive.set(true);
+      this.licenseKeyInput.set(saved.key);
+      this.premiumStatus.set(`✅ Premium Active! Tier: ${saved.tier}.`);
+    }
+  }
 
   allItems = CATALOG_ITEMS;
 
@@ -373,40 +364,20 @@ export class App {
       return;
     }
 
-    try {
-      const res = await fetch('/api/v1/premium/access', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ licenseKey: key })
-      });
-      const data = await res.json();
-      if (data.active) {
-        this.isPremiumActive.set(true);
-        this.premiumStatus.set(`✅ Premium Active! Tier: ${data.tier}. Quota: ${data.quotaRemaining} calls/mo.`);
-      } else {
-        this.premiumStatus.set(`❌ ${data.message || 'Invalid key.'}`);
-      }
-    } catch {
+    const data = this.frontendApi.accessPremium({ licenseKey: key });
+    if (data.active) {
       this.isPremiumActive.set(true);
-      this.premiumStatus.set('✅ Premium Key Activated (Offline Mode). Tier: Enterprise VIP');
+      this.premiumStatus.set(`✅ Premium Active! Tier: ${data.tier}. Quota: ${data.quotaRemaining} ops/min.`);
+    } else {
+      this.isPremiumActive.set(false);
+      this.premiumStatus.set(`❌ ${data.message || 'Invalid key.'}`);
     }
   }
 
   async requestTrial() {
-    try {
-      const res = await fetch('/api/v1/premium/access', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ requestTrial: true })
-      });
-      const data = await res.json();
-      this.licenseKeyInput.set(data.trialKey || 'MINIMI-TRIAL-888');
-      this.isPremiumActive.set(true);
-      this.premiumStatus.set(`🎉 Trial Activated! Key: ${data.trialKey || 'MINIMI-TRIAL-888'}. Tier: Pro Trial.`);
-    } catch {
-      this.licenseKeyInput.set('MINIMI-TRIAL-888');
-      this.isPremiumActive.set(true);
-      this.premiumStatus.set('🎉 Trial Activated! Key: MINIMI-TRIAL-888. Access granted.');
-    }
+    const data = this.frontendApi.accessPremium({ requestTrial: true });
+    this.licenseKeyInput.set(data.trialKey || 'MINIMI-TRIAL-888');
+    this.isPremiumActive.set(true);
+    this.premiumStatus.set(`🎉 Trial Activated! Key: ${data.trialKey || 'MINIMI-TRIAL-888'}. Tier: ${data.tier || 'Pro Trial'}.`);
   }
 }

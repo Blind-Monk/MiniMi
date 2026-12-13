@@ -1,6 +1,6 @@
 # MinimiApp
 
-Minimi is an open-source, client-side front-end web application featuring 100+ games and 100+ developer and productivity tools with zero backend dependencies and 100% phone/mobile compatibility.
+Minimi is an open-source, 100% client-side front-end web application featuring 100+ developer, media, PDF, security, network, design, and productivity tools with zero backend dependencies and full mobile/desktop compatibility.
 
 ## 🚀 Quick Start with Bun or Node.js
 
@@ -42,7 +42,7 @@ npx ng serve
 
 ### Building for Production
 
-To compile the application and generate static assets in `dist/minimi/browser`:
+To compile the application and generate static assets in `dist/minimi-app/browser`:
 
 ```bash
 # Using Bun
@@ -54,14 +54,17 @@ npm run build
 
 ### Running Unit Tests
 
-To run the unit tests:
+To run the full Vitest suite (covering `src/` and `test/`):
 
 ```bash
-# Using Bun
-bun run test
+# Run all unit tests once
+npx vitest run
 
-# Using npm
+# Or via Angular / npm test
 npm test
+
+# Using Bun
+bunx vitest run
 ```
 
 ### Deploying to GitHub Pages (`online` repository)

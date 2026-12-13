@@ -1,6 +1,6 @@
 # Minimi — Documentation Index
 
-Welcome to the official documentation for **Minimi** ("100 games. 100 tools. Zero backend.").
+Welcome to the official documentation for **Minimi** ("100+ tools. 100% client-side. Zero backend.").
 
 ---
 
@@ -18,7 +18,7 @@ Welcome to the official documentation for **Minimi** ("100 games. 100 tools. Zer
    * Installing Dependencies
    * Launching the App in Development Mode
    * Running Unit Tests & Linter
-   * Adding New Games & Tools
+   * Adding New Tools
 
 3. [**GitHub Pages Deployment Guide (`DEPLOYMENT_GITHUB_PAGES.md`)**](./DEPLOYMENT_GITHUB_PAGES.md)
    * Deploying Static Build to Target `online` Repository
@@ -42,8 +42,8 @@ Minimi natively supports both **Bun** (`bun` / `~/.bun/bin/bun`) and **Node.js**
 | :--- | :--- | :--- |
 | `bun install` | `npm install` | Install all project dependencies |
 | `bun run start` | `npm start` / `npx ng serve` | Launch local development server at `http://localhost:4200` |
-| `bun run test` | `npm test` | Execute unit test suite with Vitest |
-| `bun run build` | `npm run build` | Compile production static web bundle to `dist/minimi/browser` |
+| `bunx vitest run` | `npx vitest run` / `npm test` | Execute unit test suite with Vitest (`src/` & `test/`) |
+| `bun run build` | `npm run build` | Compile production static web bundle to `dist/minimi-app/browser` |
 | `./scripts/deploy.sh` | `./scripts/deploy.sh` | Build and force-push static pages to `online` GitHub repo |
 
 ---
@@ -55,4 +55,4 @@ Minimi natively supports both **Bun** (`bun` / `~/.bun/bin/bun`) and **Node.js**
 * **NPM / NPX:** `npm` / `npx`
 * **Angular CLI Executable:** `./node_modules/.bin/ng` or `bunx ng` / `npx ng`
 * **Main Script Path:** `scripts/deploy.sh`
-* **Build Artifact Output Path:** `dist/minimi/browser` (or `dist/minimi`)
+* **Build Artifact Output Path:** `dist/minimi-app/browser` (or `dist/minimi-app`)
