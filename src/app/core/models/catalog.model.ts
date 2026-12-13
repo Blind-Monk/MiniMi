@@ -15,6 +15,36 @@ export interface CatalogItem {
 export const CATALOG_ITEMS: CatalogItem[] = [
   // --- EXISTING TOOLS ---
   {
+    id: 'html-compiler',
+    name: 'HTML Compiler & Live Preview',
+    category: 'tools',
+    subcategory: 'Developer / Web',
+    description: 'Write, compile, and live preview HTML, CSS, and JS code directly in browser with isolated sandbox.',
+    icon: '🌐',
+    tags: ['Dev', 'HTML', 'Compiler', 'CSS', 'JavaScript', 'Popular'],
+    isPopular: true
+  },
+  {
+    id: 'md-compiler',
+    name: 'Markdown Compiler & Preview',
+    category: 'tools',
+    subcategory: 'Developer / Text',
+    description: 'Compile and render Markdown text to styled HTML live preview with table, code block, and list support.',
+    icon: '📝',
+    tags: ['Dev', 'Markdown', 'Compiler', 'Text'],
+    isPopular: true
+  },
+  {
+    id: 'code-compiler',
+    name: 'JS / Script Code Runner',
+    category: 'tools',
+    subcategory: 'Developer / Execution',
+    description: 'Execute JavaScript & script snippets in a safe client-side environment with captured console output logs.',
+    icon: '⚡',
+    tags: ['Dev', 'JavaScript', 'Script', 'Runner', 'Compiler'],
+    isPopular: true
+  },
+  {
     id: 'json-formatter',
     name: 'JSON Formatter & Tree',
     category: 'tools',
@@ -434,6 +464,15 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     tags: ['Markdown', 'Editor', 'Preview', 'HTML', 'Notes']
   },
   {
+    id: 'latex-editor',
+    name: 'LaTeX Editor & Compiler',
+    category: 'tools',
+    subcategory: 'Code & Data',
+    description: 'In-browser LaTeX document editor with predefined resume templates, live compiled preview, and print/PDF export.',
+    icon: '📄',
+    tags: ['LaTeX', 'Editor', 'Compiler', 'Resume', 'CV', 'Templates', 'TEX']
+  },
+  {
     id: 'curl-converter',
     name: 'cURL to Code Converter',
     category: 'tools',
@@ -845,6 +884,15 @@ export const CATALOG_ITEMS: CatalogItem[] = [
     description: 'Parse resume text, analyze keyword matches against job descriptions, and extract formatting suggestions.',
     icon: '👔',
     tags: ['Resume', 'CV', 'Parser', 'Keywords', 'Job', 'Match', 'Career']
+  },
+  {
+    id: 'resume-builder',
+    name: 'Interactive Resume Builder',
+    category: 'tools',
+    subcategory: 'Documents & PDF',
+    description: 'Full-featured standard resume builder with structured form sections, theme styling, and PDF print export.',
+    icon: '💼',
+    tags: ['Resume', 'Builder', 'CV', 'Career', 'PDF', 'Job', 'Templates']
   },
 
   // --- 8. Design & CSS Generators ---
