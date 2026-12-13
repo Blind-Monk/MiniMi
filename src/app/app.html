@@ -1,4 +1,7 @@
 <div class="min-h-screen flex flex-col bg-slate-900 text-slate-100">
+  <!-- Top API-as-a-Service Ad Banner -->
+  <app-api-service-top-ad />
+
   <!-- Top Header Navigation Bar -->
   <header class="sticky top-0 z-50 bg-slate-800/95 backdrop-blur-md border-b border-slate-700/80 px-3 sm:px-4 py-2.5 flex items-center justify-between shadow-lg">
     <div class="flex items-center space-x-2 sm:space-x-3 cursor-pointer shrink-0" (click)="closeActiveItem()">
@@ -9,29 +12,17 @@
         <h1 class="text-lg sm:text-xl font-black bg-gradient-to-r from-amber-300 via-amber-400 to-amber-600 bg-clip-text text-transparent tracking-wide">
           Minimi
         </h1>
-        <p class="text-[9px] sm:text-[10px] text-slate-400 font-mono hidden sm:block">100 Games. 100 Tools. Mobile Ready.</p>
+        <p class="text-[9px] sm:text-[10px] text-slate-400 font-mono hidden sm:block">100+ Tools. 100% Client-Side. Mobile Ready.</p>
       </div>
     </div>
 
-    <!-- Category Toggle Switch: GAMES vs TOOLS -->
+    <!-- Tools Mode Badge -->
     <div class="flex bg-slate-900/80 p-0.5 sm:p-1 rounded-xl border border-slate-700/60 shadow-inner">
       <button
-        (click)="selectCategory('games')"
-        [class.bg-indigo-600]="activeCategory() === 'games'"
-        [class.text-white]="activeCategory() === 'games'"
-        [class.text-slate-400]="activeCategory() !== 'games'"
-        class="px-3 sm:px-5 py-1 sm:py-1.5 rounded-lg font-semibold text-xs sm:text-sm transition-all duration-200 flex items-center space-x-1 sm:space-x-2 hover:text-white">
-        <span>🎮</span>
-        <span class="hidden xs:inline">Games</span>
-      </button>
-      <button
         (click)="selectCategory('tools')"
-        [class.bg-teal-600]="activeCategory() === 'tools'"
-        [class.text-white]="activeCategory() === 'tools'"
-        [class.text-slate-400]="activeCategory() !== 'tools'"
-        class="px-3 sm:px-5 py-1 sm:py-1.5 rounded-lg font-semibold text-xs sm:text-sm transition-all duration-200 flex items-center space-x-1 sm:space-x-2 hover:text-white">
+        class="px-3 sm:px-5 py-1 sm:py-1.5 rounded-lg font-semibold text-xs sm:text-sm bg-teal-600 text-white transition-all duration-200 flex items-center space-x-1 sm:space-x-2">
         <span>🛠️</span>
-        <span class="hidden xs:inline">Tools</span>
+        <span>Tools</span>
       </button>
     </div>
 
@@ -84,25 +75,13 @@
           </button>
         </div>
 
-        <!-- Render Specific Game or Tool Component -->
-        <div class="min-h-[450px]">
-          @switch (item.id) {
-            @case ('pvz') { <app-pvz /> }
-            @case ('turbo-speed') { <app-turbo-speed /> }
-            @case ('chess3d') { <app-chess3d /> }
-            @case ('card-clash') { <app-card-clash /> }
-            @case ('snakes-ladders') { <app-snakes-ladders /> }
-            @case ('mario3d') { <app-mario3d /> }
-            @case ('fps3d') { <app-fps3d /> }
-            @case ('horror3d') { <app-horror3d /> }
-            @case ('city-sprint') { <app-city-sprint /> }
-            @case ('snake') { <app-snake /> }
-            @case ('2048') { <app-game2048 /> }
-            @case ('blockfall') { <app-blockfall /> }
-            @case ('maze-muncher') { <app-maze-muncher /> }
-            @case ('html-compiler') { <app-code-compiler [initialMode]="'html'" /> }
-            @case ('md-compiler') { <app-code-compiler [initialMode]="'markdown'" /> }
-            @case ('code-compiler') { <app-code-compiler [initialMode]="'script'" /> }
+        <!-- Render Specific Tool Component -->
+        <div class="space-y-6">
+          <app-adsense-unit type="inarticle" />
+
+          <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+            <div class="xl:col-span-9 min-h-[450px] space-y-6">
+              @switch (item.id) {
             @case ('json-formatter') { <app-json-formatter /> }
             @case ('base64') { <app-base64 /> }
             @case ('qr-gen') { <app-qr-gen /> }
@@ -214,22 +193,37 @@
             @case ('cps-reaction-test') { <app-cps-reaction-test /> }
             @case ('kanban-board') { <app-kanban-board /> }
 
-            @default {
-              <div class="text-center py-20 text-slate-400">
-                <p class="text-lg">Module loading or placeholder for {{ item.name }}</p>
-              </div>
+              @default {
+                <div class="text-center py-20 text-slate-400">
+                  <p class="text-lg">Module loading or placeholder for {{ item.name }}</p>
+                </div>
+              }
             }
-          }
+
+              <app-adsense-unit type="unit" />
+              <app-hiring-services-ad variant="compact" />
+              <app-blindmonk-promo mode="banner" />
+            </div>
+
+            <aside class="xl:col-span-3 space-y-4">
+              <app-adsense-unit type="multiplex-vr" />
+              <app-adsense-unit type="infeed" />
+            </aside>
+          </div>
+
+          <app-adsense-unit type="multiplex-hr" />
         </div>
       </div>
     } @else {
       <!-- Grid View of Catalog Items -->
       <div class="space-y-6">
+        <app-adsense-unit type="unit" />
+
         <!-- Subheader & Search Mobile -->
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-800/40 p-4 rounded-xl border border-slate-700/50">
           <div>
             <h2 class="text-xl font-bold text-white capitalize flex items-center space-x-2">
-              <span>{{ activeCategory() === 'games' ? '🎮 Mini Games Catalog' : '🛠️ Web Utilities Catalog' }}</span>
+              <span>🛠️ Web Utilities Catalog</span>
               <span class="text-xs bg-indigo-500/20 text-indigo-400 font-mono px-2 py-0.5 rounded-full">
                 {{ filteredItems().length }} items
               </span>
@@ -252,12 +246,15 @@
           </div>
         </div>
 
+        <app-blindmonk-promo mode="banner" />
+
         <!-- Catalog Cards Grid -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
           @for (item of filteredItems(); track item.id) {
-            <div
-              (click)="openItem(item)"
-              class="bg-slate-800 hover:bg-slate-750 border border-slate-700/80 hover:border-indigo-500/50 rounded-2xl p-5 cursor-pointer transition-all duration-200 hover:-translate-y-1 hover:shadow-xl group relative flex flex-col justify-between">
+            <a
+              [href]="'tools/' + item.id"
+              (click)="openItem(item, $event)"
+              class="bg-slate-800 hover:bg-slate-750 border border-slate-700/80 hover:border-indigo-500/50 rounded-2xl p-5 cursor-pointer transition-all duration-200 hover:-translate-y-1 hover:shadow-xl group relative flex flex-col justify-between no-underline">
 
               <div>
                 <div class="flex items-start justify-between mb-3">
@@ -292,28 +289,30 @@
                   <span>→</span>
                 </span>
               </div>
-            </div>
+            </a>
           }
         </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <app-adsense-unit type="infeed" />
+          <app-adsense-unit type="inarticle" />
+        </div>
+
+        <app-adsense-unit type="multiplex-hr" />
+        <app-adsense-unit type="multiplex-vr" />
+
+        <app-hiring-services-ad variant="full" />
       </div>
     }
   </main>
 
+  <app-blindmonk-promo mode="floating" />
+
   <!-- Mobile Bottom Quick Bar -->
   <nav class="md:hidden fixed bottom-0 left-0 right-0 bg-slate-800 border-t border-slate-700 px-6 py-2 flex items-center justify-around z-40">
     <button
-      (click)="selectCategory('games')"
-      [class.text-indigo-400]="activeCategory() === 'games'"
-      [class.text-slate-400]="activeCategory() !== 'games'"
-      class="flex flex-col items-center text-xs font-medium">
-      <span class="text-lg">🎮</span>
-      <span>Games</span>
-    </button>
-    <button
       (click)="selectCategory('tools')"
-      [class.text-teal-400]="activeCategory() === 'tools'"
-      [class.text-slate-400]="activeCategory() !== 'tools'"
-      class="flex flex-col items-center text-xs font-medium">
+      class="flex flex-col items-center text-xs font-medium text-teal-400">
       <span class="text-lg">🛠️</span>
       <span>Tools</span>
     </button>
@@ -348,8 +347,8 @@
             💎
           </div>
           <div>
-            <h3 class="text-xl font-bold text-white">Get Premium API Access</h3>
-            <p class="text-xs text-slate-400">Unlock high-speed backend endpoints & unlimited tool limits</p>
+            <h3 class="text-xl font-bold text-white">Get Premium Client-Side Access</h3>
+            <p class="text-xs text-slate-400">Unlock unlimited local browser processing & pro tool features</p>
           </div>
         </div>
 
@@ -357,10 +356,10 @@
           <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-700/60 space-y-2">
             <h4 class="text-sm font-semibold text-amber-300">Premium Features Included:</h4>
             <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside">
-              <li>High-resolution 3D Graphics & Custom Shaders</li>
-              <li>Server-side batch PDF processing & OCR</li>
-              <li>REST API keys for developers & automated tools</li>
-              <li>Global highscore synchronization across devices</li>
+              <li>Unlimited client-side batch PDF processing & compression</li>
+              <li>Custom SVG / Vector QR Code branding exports</li>
+              <li>100% private in-browser execution with zero server uploads</li>
+              <li>Local preference & key persistence across sessions</li>
             </ul>
           </div>
 

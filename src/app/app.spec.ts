@@ -14,14 +14,14 @@ describe('App Component', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should default to games category', () => {
-    expect(component.activeCategory()).toBe('games');
+  it('should default to tools category', () => {
+    expect(component.activeCategory()).toBe('tools');
   });
 
   it('should filter catalog items by query', () => {
-    component.searchQuery.set('Groaners');
+    component.searchQuery.set('JSON Formatter');
     expect(component.filteredItems().length).toBeGreaterThan(0);
-    expect(component.filteredItems()[0].id).toBe('pvz');
+    expect(component.filteredItems()[0].id).toBe('json-formatter');
   });
 
   it('should support fuzzy synonym search', () => {
@@ -32,12 +32,13 @@ describe('App Component', () => {
 
   it('should toggle favorites', () => {
     const mockEvent = new MouseEvent('click');
-    component.toggleFavorite('snake', mockEvent);
-    expect(component.isFav('snake')).toBe(true);
+    component.toggleFavorite('base64', mockEvent);
+    expect(component.isFav('base64')).toBe(true);
   });
 
-  it('should contain all 100 tools in catalog', () => {
+  it('should contain only tools and at least 100 tools in catalog', () => {
     const tools = CATALOG_ITEMS.filter(item => item.category === 'tools');
+    expect(tools.length).toBe(CATALOG_ITEMS.length);
     expect(tools.length).toBeGreaterThanOrEqual(100);
   });
 });
