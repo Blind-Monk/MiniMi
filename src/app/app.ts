@@ -1,6 +1,8 @@
-import { Component, signal, computed } from '@angular/core';
+import { Component, OnDestroy, Optional, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { NavigationEnd, Router } from '@angular/router';
+import { Subscription } from 'rxjs';
 import { CATALOG_ITEMS, CatalogItem, ItemCategory } from './core/models/catalog.model';
 import { FrontendApiService } from './core/services/frontend-api.service';
 import { AdsenseUnitComponent } from './shared/ads/adsense-unit.component';
@@ -243,8 +245,10 @@ import { KanbanBoardComponent } from './features/tools/productivity-tools/kanban
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
+export class App implements OnDestroy {
   private frontendApi = new FrontendApiService();
+  private routerSub?: Subscription;
+  private popstateHandler = () => this.syncFromUrl();
 
   activeCategory = signal<ItemCategory>('tools');
   searchQuery = signal<string>('');
@@ -257,12 +261,57 @@ export class App {
   premiumStatus = signal<string>('');
   isPremiumActive = signal<boolean>(false);
 
-  constructor() {
+  constructor(@Optional() private router?: Router) {
     const saved = this.frontendApi.getSavedPremiumState();
     if (saved?.active) {
       this.isPremiumActive.set(true);
       this.licenseKeyInput.set(saved.key);
       this.premiumStatus.set(`✅ Premium Active! Tier: ${saved.tier}.`);
+    }
+
+    this.syncFromUrl();
+
+    if (this.router) {
+      this.routerSub = this.router.events.subscribe(event => {
+        if (event instanceof NavigationEnd) {
+          this.syncFromUrl(event.urlAfterRedirects);
+        }
+      });
+    }
+
+    if (typeof window !== 'undefined') {
+      window.addEventListener('popstate', this.popstateHandler);
+    }
+  }
+
+  ngOnDestroy(): void {
+    this.routerSub?.unsubscribe();
+    if (typeof window !== 'undefined') {
+      window.removeEventListener('popstate', this.popstateHandler);
+    }
+  }
+
+  syncFromUrl(urlPath?: string): void {
+    const path =
+      urlPath ??
+      (typeof window !== 'undefined' ? window.location.pathname : '/');
+    const match = path.match(/\/tools\/([^/?#]+)/);
+    if (match) {
+      const id = decodeURIComponent(match[1]);
+      const found = this.allItems.find(item => item.id === id) ?? null;
+      this.selectedItem.set(found);
+      this.updateDocumentTitle(found);
+    } else {
+      this.selectedItem.set(null);
+      this.updateDocumentTitle(null);
+    }
+  }
+
+  private updateDocumentTitle(item: CatalogItem | null): void {
+    if (typeof document !== 'undefined') {
+      document.title = item
+        ? `${item.name} — Minimi Tools`
+        : 'Minimi — Open-Source Front-End Web App';
     }
   }
 
@@ -324,15 +373,32 @@ export class App {
 
   selectCategory(cat: ItemCategory) {
     this.activeCategory.set(cat);
-    this.selectedItem.set(null);
+    this.closeActiveItem();
   }
 
-  openItem(item: CatalogItem) {
+  openItem(item: CatalogItem, event?: Event) {
+    event?.preventDefault();
     this.selectedItem.set(item);
+    this.updateDocumentTitle(item);
+    if (this.router) {
+      this.router.navigate(['/tools', item.id]);
+    } else if (typeof window !== 'undefined' && window.history?.pushState) {
+      window.history.pushState({ toolId: item.id }, '', `/tools/${encodeURIComponent(item.id)}`);
+    }
+    if (typeof window !== 'undefined' && typeof window.scrollTo === 'function') {
+      window.scrollTo(0, 0);
+    }
   }
 
-  closeActiveItem() {
+  closeActiveItem(event?: Event) {
+    event?.preventDefault();
     this.selectedItem.set(null);
+    this.updateDocumentTitle(null);
+    if (this.router) {
+      this.router.navigate(['/']);
+    } else if (typeof window !== 'undefined' && window.history?.pushState) {
+      window.history.pushState({}, '', '/');
+    }
   }
 
   toggleFavorite(id: string, event: Event) {

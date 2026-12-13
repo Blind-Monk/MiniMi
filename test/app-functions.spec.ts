@@ -72,6 +72,29 @@ describe('App & Catalog Functions', () => {
     expect(app.selectedItem()).toBeNull();
   });
 
+  it('syncs selectedItem with URL and browser back (popstate) between tools and menu', () => {
+    const first = CATALOG_ITEMS[0];
+    const second = CATALOG_ITEMS[1];
+
+    app.openItem(first);
+    expect(window.location.pathname).toBe(`/tools/${first.id}`);
+    expect(document.title).toContain(first.name);
+
+    app.openItem(second);
+    expect(window.location.pathname).toBe(`/tools/${second.id}`);
+
+    // Simulate browser Back to first tool
+    window.history.replaceState({}, '', `/tools/${first.id}`);
+    window.dispatchEvent(new PopStateEvent('popstate'));
+    expect(app.selectedItem()?.id).toBe(first.id);
+
+    // Simulate browser Back to menu page
+    window.history.replaceState({}, '', '/');
+    window.dispatchEvent(new PopStateEvent('popstate'));
+    expect(app.selectedItem()).toBeNull();
+    expect(document.title).toBe('Minimi — Open-Source Front-End Web App');
+  });
+
   it('toggles favorites without propagating click event', () => {
     let stopped = false;
     const evt = {
