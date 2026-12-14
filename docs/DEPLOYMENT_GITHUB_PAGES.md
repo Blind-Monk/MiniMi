@@ -12,7 +12,7 @@ When code is pushed to `main` (or triggered manually via `workflow_dispatch`), G
 2. Installs dependencies (`npm ci`).
 3. Compiles the static Angular production bundle and generates all static tool pages:
    ```bash
-   npx ng build --base-href "/<repo-name>/"
+   npx ng build --base-href "/"
    node scripts/generate-static-pages.mjs
    ```
 4. Adds `.nojekyll` (to bypass Jekyll) and copies `index.html` to `404.html` (for routing fallback).

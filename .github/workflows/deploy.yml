@@ -28,7 +28,7 @@ jobs:
 
       - name: Build Static Angular Application & Tool Pages
         run: |
-          npx ng build --base-href "/${{ github.event.repository.name }}/"
+          npx ng build --base-href "/"
           node scripts/generate-static-pages.mjs
 
       - name: Commit and Push Static Content to 'pages' Branch
