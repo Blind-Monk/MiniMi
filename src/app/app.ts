@@ -305,18 +305,40 @@ export class App implements OnDestroy {
       const id = decodeURIComponent(match[1]);
       const found = this.allItems.find(item => item.id === id) ?? null;
       this.selectedItem.set(found);
-      this.updateDocumentTitle(found);
+      this.updateSeoMetadata(found);
     } else {
       this.selectedItem.set(null);
-      this.updateDocumentTitle(null);
+      this.updateSeoMetadata(null);
     }
   }
 
-  private updateDocumentTitle(item: CatalogItem | null): void {
-    if (typeof document !== 'undefined') {
-      document.title = item
-        ? `${item.name} — Minimi Tools`
-        : 'Minimi — Open-Source Front-End Web App';
+  private updateSeoMetadata(item: CatalogItem | null): void {
+    if (typeof document === 'undefined') return;
+
+    const title = item
+      ? `${item.name} — Free Online Tool | Minimi`
+      : 'Minimi — 100+ Free Online Developer, PDF, Image & Utility Tools';
+    const description = item
+      ? item.description
+      : '100+ free, fast, 100% client-side online tools: PDF Swiss Army Knife, JSON formatter, image compressor, audio/video tools, regex tester, password & hash generators, CSS generators, and more.';
+    const url = item
+      ? `https://minime.blindmonk.in/tools/${item.id}`
+      : 'https://minime.blindmonk.in/';
+
+    document.title = title;
+    this.setMetaTag('meta[name="description"]', 'content', description);
+    this.setMetaTag('meta[property="og:title"]', 'content', title);
+    this.setMetaTag('meta[property="og:description"]', 'content', description);
+    this.setMetaTag('meta[property="og:url"]', 'content', url);
+    this.setMetaTag('meta[name="twitter:title"]', 'content', title);
+    this.setMetaTag('meta[name="twitter:description"]', 'content', description);
+    this.setMetaTag('link[rel="canonical"]', 'href', url);
+  }
+
+  private setMetaTag(selector: string, attr: string, value: string): void {
+    const el = document.querySelector(selector);
+    if (el) {
+      el.setAttribute(attr, value);
     }
   }
 
@@ -384,7 +406,7 @@ export class App implements OnDestroy {
   openItem(item: CatalogItem, event?: Event) {
     event?.preventDefault();
     this.selectedItem.set(item);
-    this.updateDocumentTitle(item);
+    this.updateSeoMetadata(item);
     if (this.router) {
       this.router.navigate(['/tools', item.id]);
     } else if (typeof window !== 'undefined' && window.history?.pushState) {
@@ -398,7 +420,7 @@ export class App implements OnDestroy {
   closeActiveItem(event?: Event) {
     event?.preventDefault();
     this.selectedItem.set(null);
-    this.updateDocumentTitle(null);
+    this.updateSeoMetadata(null);
     if (this.router) {
       this.router.navigate(['/']);
     } else if (typeof window !== 'undefined' && window.history?.pushState) {

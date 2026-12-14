@@ -1,0 +1,13 @@
+# Minimi Tools
+
+> Minimi is a collection of free, browser-based developer, PDF, image, audio/video, security, design, and productivity tools. Files and text are processed locally in the browser whenever possible.
+
+## Main pages
+
+- [Minimi Tools homepage](https://minime.blindmonk.in/): Browse all tools and search by task.
+- [Sitemap](https://minime.blindmonk.in/sitemap.xml): Complete machine-readable list of public pages.
+- [Full AI-readable tool catalog](https://minime.blindmonk.in/llms-full.txt): Detailed descriptions and URLs for every tool.
+
+## Usage
+
+Use each tool page URL for the canonical description of a tool. The production build generates the complete tool catalog in this file.

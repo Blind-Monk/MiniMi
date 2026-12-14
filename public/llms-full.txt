@@ -1,0 +1,8 @@
+# Minimi Tools - Complete Catalog
+
+> Machine-readable reference for all public Minimi tool pages.
+
+The production build generates a complete catalog from the current tool definitions.
+
+- [Minimi Tools homepage](https://minime.blindmonk.in/)
+- [Machine-readable sitemap](https://minime.blindmonk.in/sitemap.xml)

@@ -92,7 +92,7 @@ describe('App & Catalog Functions', () => {
     window.history.replaceState({}, '', '/');
     window.dispatchEvent(new PopStateEvent('popstate'));
     expect(app.selectedItem()).toBeNull();
-    expect(document.title).toBe('Minimi — Open-Source Front-End Web App');
+    expect(document.title).toBe('Minimi — 100+ Free Online Developer, PDF, Image & Utility Tools');
   });
 
   it('toggles favorites without propagating click event', () => {
