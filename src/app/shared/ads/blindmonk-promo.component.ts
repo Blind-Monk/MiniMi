@@ -12,35 +12,35 @@ export interface BlindmonkHighlight {
 export const BLINDMONK_HIGHLIGHTS: BlindmonkHighlight[] = [
   {
     id: 'engineering',
-    badge: 'Services',
-    title: 'Full-Stack SaaS, AI/LLM & Cloud DevOps',
+    badge: 'Services & Engineering',
+    title: 'Full-Stack SaaS, AI/LLM, Cloud DevOps & Apps',
     summary:
-      'Custom web & mobile platforms, production AI/LLM integrations, zero-trust cloud DevOps, and technical consulting.',
-    tags: ['Full-Stack SaaS', 'Custom AI/LLM', 'Cloud & DevOps']
+      '29+ professional services spanning Custom AI Agents, RAG & Fine-Tuning, Full-Stack SaaS, Mobile Apps, Cloud Hosting, VPS, Domain/DNS, Business Email, CI/CD & Systems Automation.',
+    tags: ['Custom AI & RAG', 'Full-Stack SaaS', 'Mobile Apps', 'Cloud DevOps', 'Backend & API']
   },
   {
     id: 'security',
-    badge: 'Security',
-    title: 'Cybersecurity, Pentesting & Ethical Hacking',
+    badge: 'Security & Automation',
+    title: 'AIST, SAST, DAST, SCA & Cybersecurity Pentesting',
     summary:
-      'Zero-trust security audits, penetration testing, ethical hacking workshops, and high-ROI performance marketing.',
-    tags: ['Penetration Testing', 'Ethical Hacking', 'Zero-Trust']
+      'Automated Security Testing (AIST), Static (SAST), Dynamic (DAST), Software Composition Analysis (SCA), zero-trust security audits, penetration testing, and ethical hacking workshops.',
+    tags: ['AIST & SAST', 'DAST & SCA', 'Penetration Testing', 'Ethical Hacking', 'Workshops']
   },
   {
-    id: 'wisewords',
-    badge: 'Product Pillar',
-    title: 'WiseWords & Wisdom Intelligence',
+    id: 'products',
+    badge: 'Products & Ecosystem',
+    title: 'JobHunter, Minimi, WiseWords, Minrok & Wisdom',
     summary:
-      'Proprietary knowledge and AI-driven decision platforms built for clarity, speed, and enterprise reliability.',
-    tags: ['WiseWords', 'Wisdom', 'AI Knowledge']
+      'Explore JobHunter for hiring & private listings, Minimi developer tools, WiseWords AI router, Minrok payment orchestration, Wisdom OSINT platform, Mumble, and Project Woof media.',
+    tags: ['JobHunter', 'Minimi', 'WiseWords', 'Minrok', 'Wisdom OSINT']
   },
   {
-    id: 'minrok',
-    badge: 'Ecosystem',
-    title: 'Minrok, Hardware & Silicon & Media',
+    id: 'strategy',
+    badge: 'Strategy & GTM',
+    title: 'Architecture Reviews, Technical Due Diligence & Ads',
     summary:
-      'Next-generation consumer & developer tools spanning Minrok software, custom Hardware & Silicon, and digital Media.',
-    tags: ['Minrok', 'Hardware & Silicon', 'Media']
+      'Expert architecture & scaling reviews, GTM strategy, technical due diligence, tech stack quote consultation, hiring services with custom interviews, and performance marketing ads.',
+    tags: ['Architecture Reviews', 'Due Diligence', 'Hiring Services', 'Performance Marketing', 'Hardware']
   }
 ];
 
