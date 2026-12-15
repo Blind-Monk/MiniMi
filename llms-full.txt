@@ -1,0 +1,795 @@
+# Minimi Tools - Complete Catalog
+
+> Machine-readable reference for all public Minimi tool pages.
+
+## HTML Compiler & Live Preview
+
+URL: https://minime.blindmonk.in/tools/html-compiler
+Category: Developer / Web
+Description: Write, compile, and live preview HTML, CSS, and JS code directly in browser with isolated sandbox.
+Keywords: Dev, HTML, Compiler, CSS, JavaScript, Popular
+
+## Markdown Compiler & Preview
+
+URL: https://minime.blindmonk.in/tools/md-compiler
+Category: Developer / Text
+Description: Compile and render Markdown text to styled HTML live preview with table, code block, and list support.
+Keywords: Dev, Markdown, Compiler, Text
+
+## JS / Script Code Runner
+
+URL: https://minime.blindmonk.in/tools/code-compiler
+Category: Developer / Execution
+Description: Execute JavaScript & script snippets in a safe client-side environment with captured console output logs.
+Keywords: Dev, JavaScript, Script, Runner, Compiler
+
+## JSON Formatter & Tree
+
+URL: https://minime.blindmonk.in/tools/json-formatter
+Category: Developer
+Description: Format, validate, minify, and visually inspect JSON structures with error highlighting.
+Keywords: Dev, JSON, Formatter, Prettify, Minify
+
+## Base64 Encoder / Decoder
+
+URL: https://minime.blindmonk.in/tools/base64
+Category: Developer / Crypto
+Description: Encode plain text or binary string data to Base64 and decode Base64 back to plain text.
+Keywords: Dev, Security, Base64, Decode, Encode
+
+## QR Code Generator
+
+URL: https://minime.blindmonk.in/tools/qr-gen
+Category: Media / Utilities
+Description: Generate high-resolution SVG/Canvas QR codes with custom colors, custom module shapes, logo overlay, and background tinting.
+Keywords: Media, QR, Utility, Barcode, Generator
+
+## Regex Tester & Evaluator
+
+URL: https://minime.blindmonk.in/tools/regex-tester
+Category: Developer
+Description: Test regular expressions in real time against sample strings with match highlighting and capture group breakdowns.
+Keywords: Dev, Regex, Text, Pattern, Match
+
+## Crypto Hash Generator
+
+URL: https://minime.blindmonk.in/tools/hash-gen
+Category: Security
+Description: Generate SHA-256, SHA-512, SHA-1, and MD5 cryptographic digests instantly via Web Crypto API.
+Keywords: Security, Crypto, Hash, SHA256, MD5
+
+## Password & Entropy Generator
+
+URL: https://minime.blindmonk.in/tools/pass-gen
+Category: Security
+Description: Create cryptographically strong passwords with custom length slider, character toggles, bit entropy score, and crack time analysis.
+Keywords: Security, Password, Utility, Entropy, Secret
+
+## PDF Swiss Army Knife & Utilities
+
+URL: https://minime.blindmonk.in/tools/pdf-tools
+Category: Documents / Utilities
+Description: Complete client-side PDF processing suite: Compress, Convert (Word/Excel/Images), Merge/Split/Rotate, Edit/Watermark/Redact, Fill & Sign, AI Chat Assistant, and Camera Scanner.
+Keywords: PDF, Compress, Convert, Edit, Sign, AI, Scanner, Popular, Size
+
+## Invoice Generator
+
+URL: https://minime.blindmonk.in/tools/invoice-generator
+Category: Documents / Business
+Description: Create, customize, save, and print professional invoices. Everything stays on your device.
+Keywords: Invoice, Bill, Business, PDF, Documents, Receipt
+
+## Image Compressor
+
+URL: https://minime.blindmonk.in/tools/img-compress
+Category: Image & Graphics
+Description: JPEG, PNG, WebP, AVIF compression with target file size sliders and side-by-side quality preview.
+Keywords: Image, Compress, Optimize, Size, Reduce, Quality, WebP, JPEG, PNG, AVIF
+
+## Image Format Converter
+
+URL: https://minime.blindmonk.in/tools/img-convert
+Category: Image & Graphics
+Description: Convert images instantly between PNG, JPG, WebP, AVIF, BMP, TIFF, and GIF formats client-side.
+Keywords: Image, Convert, Format, PNG, JPG, WebP, AVIF, BMP, TIFF
+
+## Resolution & Image Resizer
+
+URL: https://minime.blindmonk.in/tools/img-resize
+Category: Image & Graphics
+Description: Resize image dimensions by exact pixel width/height or dynamic percentage scaling.
+Keywords: Image, Resize, Dimension, Pixels, Scale, Resolution, Size
+
+## Image Cropper & Rotator
+
+URL: https://minime.blindmonk.in/tools/img-crop
+Category: Image & Graphics
+Description: Crop standard aspect ratios (1:1, 16:9, 4:3), flip horizontally/vertically, and rotate freely.
+Keywords: Image, Crop, Rotate, Flip, Aspect Ratio, Cut
+
+## Image Morpher / Blender
+
+URL: https://minime.blindmonk.in/tools/img-blend
+Category: Image & Graphics
+Description: Blend two images using opacity sliders or overlay vibrant gradient masks and blend modes.
+Keywords: Image, Blend, Morph, Overlay, Gradient, Mix
+
+## SVG to PNG/JPEG Converter
+
+URL: https://minime.blindmonk.in/tools/svg-convert
+Category: Image & Graphics
+Description: Rasterize scalable vector graphics (SVG) into crisp high-resolution PNG or JPEG images.
+Keywords: SVG, Vector, PNG, JPEG, Rasterize, Convert
+
+## Favicon Generator
+
+URL: https://minime.blindmonk.in/tools/favicon-gen
+Category: Image & Graphics
+Description: Generate multi-resolution favicons (16x16, 32x32, 180x180, ICO) with ready HTML web snippet tags.
+Keywords: Favicon, Icon, Web, ICO, HTML, App Icon
+
+## Color Palette Extracted from Image
+
+URL: https://minime.blindmonk.in/tools/palette-extract
+Category: Image & Graphics
+Description: Extract dominant color palettes with HEX/RGB codes and copy color schemes in one click.
+Keywords: Color, Palette, Extract, HEX, RGB, Theme, Image
+
+## Image Background Remover
+
+URL: https://minime.blindmonk.in/tools/bg-remove
+Category: Image & Graphics
+Description: Client-side background isolation and cutout tool with chroma-key and magic wand precision.
+Keywords: Background, Remove, Cutout, Transparent, Chroma, Image
+
+## Watermark Adder
+
+URL: https://minime.blindmonk.in/tools/watermark-add
+Category: Image & Graphics
+Description: Stamp custom text or logo image watermarks across single photos or batches of images.
+Keywords: Watermark, Stamp, Logo, Copyright, Batch, Image
+
+## GIF Maker / Editor
+
+URL: https://minime.blindmonk.in/tools/gif-maker
+Category: Image & Graphics
+Description: Combine animated frame sequences, adjust frame delays, optimize palette, and extract frames.
+Keywords: GIF, Animation, Frames, Editor, Optimize, Extract
+
+## Image Metadata (EXIF) Viewer & Stripper
+
+URL: https://minime.blindmonk.in/tools/exif-viewer
+Category: Image & Graphics
+Description: Inspect camera model, aperture, shutter speed, GPS location, and scrub sensitive metadata.
+Keywords: EXIF, Metadata, GPS, Camera, Strip, Clean, Privacy
+
+## ASCII Art Generator
+
+URL: https://minime.blindmonk.in/tools/ascii-art
+Category: Image & Graphics
+Description: Convert photos and graphics into customizable text-based character art grids.
+Keywords: ASCII, Art, Text, Character, Convert, Retro
+
+## Pixel Art Maker / Editor
+
+URL: https://minime.blindmonk.in/tools/pixel-art
+Category: Image & Graphics
+Description: Draw 8-bit and 16-bit retro pixel art on custom grid canvases with color swatches and PNG export.
+Keywords: Pixel, Art, Draw, Retro, Grid, 8bit, Canvas
+
+## Image Blur / Pixelate Tool
+
+URL: https://minime.blindmonk.in/tools/img-blur
+Category: Image & Graphics
+Description: Obfuscate sensitive information, faces, or credentials on screenshots using blur and pixelation brushes.
+Keywords: Blur, Pixelate, Hide, Censor, Obfuscate, Screenshot
+
+## Video Compressor
+
+URL: https://minime.blindmonk.in/tools/video-compress
+Category: Video & Audio
+Description: Reduce MP4, MOV, and WebM video file sizes directly in-browser using client-side compression canvas.
+Keywords: Video, Compress, Reduce, MP4, WebM, Size
+
+## Video Format Converter
+
+URL: https://minime.blindmonk.in/tools/video-convert
+Category: Video & Audio
+Description: Shift video formats between MP4, WebM, AVI, and MOV for maximum web and device compatibility.
+Keywords: Video, Convert, MP4, WebM, AVI, MOV, Format
+
+## Video to GIF Converter
+
+URL: https://minime.blindmonk.in/tools/video-gif
+Category: Video & Audio
+Description: Select exact video clip timestamps and convert video segments into lightweight animated GIFs.
+Keywords: Video, GIF, Convert, Clip, Animation
+
+## Video Trimmer & Cutter
+
+URL: https://minime.blindmonk.in/tools/video-trim
+Category: Video & Audio
+Description: Trim start and end time limits of video tracks and export precise clips.
+Keywords: Video, Trim, Cut, Clip, Timestamp
+
+## Audio Compressor
+
+URL: https://minime.blindmonk.in/tools/audio-compress
+Category: Video & Audio
+Description: Compress MP3, WAV, and AAC bitrate quality to lower file size while keeping clear fidelity.
+Keywords: Audio, Compress, MP3, WAV, Bitrate, Size
+
+## Audio Format Converter
+
+URL: https://minime.blindmonk.in/tools/audio-convert
+Category: Video & Audio
+Description: Convert sound files between WAV, MP3, FLAC, OGG, and AAC formats.
+Keywords: Audio, Convert, WAV, MP3, FLAC, OGG, AAC
+
+## Song / Audio Cutter & Ringtone Maker
+
+URL: https://minime.blindmonk.in/tools/audio-cut
+Category: Video & Audio
+Description: Trim audio tracks with waveform editor preview, create custom ringtones, and export trimmed audio.
+Keywords: Audio, Cut, Trim, Ringtone, Song, Waveform
+
+## Audio Pitch & Speed Changer
+
+URL: https://minime.blindmonk.in/tools/pitch-speed
+Category: Video & Audio
+Description: Adjust playback speed/tempo independent of pitch, or shift key pitch without affecting speed.
+Keywords: Audio, Pitch, Speed, Tempo, Key, Playback
+
+## Tone / Frequency Generator
+
+URL: https://minime.blindmonk.in/tools/tone-gen
+Category: Video & Audio
+Description: Generate continuous sine, square, sawtooth, and triangle audio frequencies with precise Hz control.
+Keywords: Tone, Frequency, Hz, Sine, Audio, Generator
+
+## Instrument Tuner
+
+URL: https://minime.blindmonk.in/tools/instrument-tuner
+Category: Video & Audio
+Description: Tune guitars, violins, and instruments in real time using microphone input and Web Audio pitch detection.
+Keywords: Tuner, Guitar, Instrument, Microphone, Pitch, Audio
+
+## Metronome Utility
+
+URL: https://minime.blindmonk.in/tools/metronome
+Category: Video & Audio
+Description: Visual beat pendulum and audio click track for musicians with customizable BPM and time signatures.
+Keywords: Metronome, BPM, Beat, Tempo, Music, Rhythm
+
+## Audio Volume Booster
+
+URL: https://minime.blindmonk.in/tools/volume-booster
+Category: Video & Audio
+Description: Amplify low decibel quiet audio and video tracks up to 500% with gain control and distortion limiter.
+Keywords: Audio, Volume, Boost, Gain, Amplify, Sound
+
+## Video Frame Extractor
+
+URL: https://minime.blindmonk.in/tools/video-frame-extract
+Category: Video & Audio
+Description: Extract crisp high-resolution PNG image frames from video files at specified timestamps or frame intervals.
+Keywords: Video, Frame, Extract, PNG, Snapshot, Image
+
+## SQL Formatter & Minifier
+
+URL: https://minime.blindmonk.in/tools/sql-format
+Category: Code & Data
+Description: Beautify, indent, uppercase SQL keywords, and minify complex database queries.
+Keywords: SQL, Format, Minify, Query, Database, Beautify
+
+## HTML Formatter & Minifier
+
+URL: https://minime.blindmonk.in/tools/html-format
+Category: Code & Data
+Description: Beautify nested HTML code structures with clean indentation or compress whitespace into minified HTML.
+Keywords: HTML, Format, Minify, Beautify, Code, Web
+
+## CSS / SCSS / LESS Formatter & Minifier
+
+URL: https://minime.blindmonk.in/tools/css-format
+Category: Code & Data
+Description: Structure stylesheets with clean indentation or minify CSS rulesets for maximum web loading speed.
+Keywords: CSS, SCSS, LESS, Format, Minify, Stylesheet
+
+## JavaScript / TypeScript Minifier & Beautifier
+
+URL: https://minime.blindmonk.in/tools/js-minifier
+Category: Code & Data
+Description: Minify JS/TS code by stripping comments and white space, or format obfuscated code cleanly.
+Keywords: JS, TS, JavaScript, TypeScript, Minify, Format, Beautify
+
+## XML Formatter & Tree Viewer
+
+URL: https://minime.blindmonk.in/tools/xml-viewer
+Category: Code & Data
+Description: Format raw XML documents into collapsible tree views with syntax validation.
+Keywords: XML, Format, Tree, Viewer, Code, Validate
+
+## YAML to JSON / JSON to YAML Converter
+
+URL: https://minime.blindmonk.in/tools/yaml-json
+Category: Code & Data
+Description: Seamless bidirectional conversion between YAML configuration files and JSON objects.
+Keywords: YAML, JSON, Convert, Config, Data
+
+## JSON to CSV / CSV to JSON Converter
+
+URL: https://minime.blindmonk.in/tools/json-csv
+Category: Code & Data
+Description: Convert JSON arrays to tabular CSV files and flatten structured CSV rows into JSON objects.
+Keywords: JSON, CSV, Convert, Table, Spreadsheet, Data
+
+## JSON to Type Definitions
+
+URL: https://minime.blindmonk.in/tools/json-types
+Category: Code & Data
+Description: Generate TypeScript interfaces, Go structs, Python Pydantic models, or Java POJOs from JSON objects.
+Keywords: JSON, Types, TypeScript, Go, Python, Struct, Interface
+
+## Markdown Live Preview Editor
+
+URL: https://minime.blindmonk.in/tools/markdown-editor
+Category: Code & Data
+Description: Split-pane Markdown notes editor with live side-by-side HTML preview and quick syntax bar.
+Keywords: Markdown, Editor, Preview, HTML, Notes
+
+## LaTeX Editor & Compiler
+
+URL: https://minime.blindmonk.in/tools/latex-editor
+Category: Code & Data
+Description: In-browser LaTeX document editor with predefined resume templates, live compiled preview, and print/PDF export.
+Keywords: LaTeX, Editor, Compiler, Resume, CV, Templates, TEX
+
+## cURL to Code Converter
+
+URL: https://minime.blindmonk.in/tools/curl-converter
+Category: Code & Data
+Description: Convert cURL terminal commands into Fetch API, Axios, Python Requests, PHP, or Go code snippets.
+Keywords: cURL, Fetch, Axios, Python, PHP, API, Request
+
+## GraphQL Query Validator & Formatter
+
+URL: https://minime.blindmonk.in/tools/graphql-validator
+Category: Code & Data
+Description: Validate GraphQL syntax, check query depth, format query blocks, and extract variables.
+Keywords: GraphQL, Query, Validate, Format, API
+
+## TOML to JSON / JSON to TOML Converter
+
+URL: https://minime.blindmonk.in/tools/toml-json
+Category: Code & Data
+Description: Convert TOML config files (Cargo.toml, pyproject.toml) to JSON and back instantly.
+Keywords: TOML, JSON, Convert, Config, Rust, Python
+
+## Plist (Apple XML) to JSON Converter
+
+URL: https://minime.blindmonk.in/tools/plist-json
+Category: Code & Data
+Description: Parse Apple Property List (.plist) XML files into easy JSON data objects.
+Keywords: Plist, Apple, JSON, Convert, iOS, macOS
+
+## SQL Schema Visualizer
+
+URL: https://minime.blindmonk.in/tools/sql-schema-visualizer
+Category: Code & Data
+Description: Render database CREATE TABLE statements into interactive ER diagram tables with foreign key relationship lines.
+Keywords: SQL, Schema, Visualizer, ERD, Diagram, Database
+
+## Text Diff / Compare Checker
+
+URL: https://minime.blindmonk.in/tools/text-diff
+Category: Text Manipulation
+Description: Side-by-side or inline text comparison highlighting insertions, deletions, and modified lines.
+Keywords: Diff, Compare, Text, Highlight, Compare, Side-by-side
+
+## String Case Converter
+
+URL: https://minime.blindmonk.in/tools/case-converter
+Category: Text Manipulation
+Description: Transform strings into camelCase, snake_case, PascalCase, kebab-case, UPPERCASE, and lowercase.
+Keywords: String, Case, camelCase, snake_case, PascalCase, kebab-case
+
+## Line Sort & Deduplicator
+
+URL: https://minime.blindmonk.in/tools/line-sort-dedupe
+Category: Text Manipulation
+Description: Sort lines alphabetically or numerically, remove duplicate entries, and scrub empty lines.
+Keywords: Sort, Deduplicate, Unique, Lines, Text, Clean
+
+## Text Inspector & Counter
+
+URL: https://minime.blindmonk.in/tools/text-inspector
+Category: Text Manipulation
+Description: Live character count, word count, sentence count, line count, and estimated reading time calculator.
+Keywords: Text, Count, Words, Characters, Reading Time, Inspector
+
+## HTML Entity Encoder / Decoder
+
+URL: https://minime.blindmonk.in/tools/html-entity
+Category: Text Manipulation
+Description: Convert special characters into HTML entities (&lt;, &gt;, &amp;) and decode entities back to plain text.
+Keywords: HTML, Entity, Encode, Decode, Special Characters
+
+## URL Encoder / Decoder
+
+URL: https://minime.blindmonk.in/tools/url-encoder
+Category: Text Manipulation
+Description: Encode parameters safely into percent-encoded URL strings and decode query parameters.
+Keywords: URL, Encode, Decode, URI, Query, Percent
+
+## Backslash Escape / Unescape Tool
+
+URL: https://minime.blindmonk.in/tools/backslash-escape
+Category: Text Manipulation
+Description: Escape quotes, newlines, and special characters for JS, JSON, and regex strings.
+Keywords: Escape, Unescape, Backslash, String, Quotes, JSON
+
+## Lorem Ipsum / Placeholder Text Generator
+
+URL: https://minime.blindmonk.in/tools/lorem-ipsum
+Category: Text Manipulation
+Description: Generate paragraphs, sentences, bullet lists, or word counts of classic placeholder text.
+Keywords: Lorem, Ipsum, Generator, Placeholder, Text, Dummy
+
+## Find and Replace Regex Tool
+
+URL: https://minime.blindmonk.in/tools/find-replace-regex
+Category: Text Manipulation
+Description: Perform powerful search and replace operations across multiline text blocks using Regular Expressions.
+Keywords: Regex, Find, Replace, Text, Pattern, Search
+
+## Slugify Tool
+
+URL: https://minime.blindmonk.in/tools/slugify
+Category: Text Manipulation
+Description: Convert titles and phrases into clean, lowercased, URL-safe permalink slugs.
+Keywords: Slugify, Slug, URL, Permalink, SEO, Title
+
+## Text Reverse / Flip Generator
+
+URL: https://minime.blindmonk.in/tools/text-reverse
+Category: Text Manipulation
+Description: Reverse string character order, flip text upside down, or mirror text backwards.
+Keywords: Text, Reverse, Flip, Upside Down, Mirror, String
+
+## CSV to Markdown Table Converter
+
+URL: https://minime.blindmonk.in/tools/csv-markdown-table
+Category: Text Manipulation
+Description: Convert raw CSV comma-delimited data into formatted Markdown table syntax.
+Keywords: CSV, Markdown, Table, Convert, Grid
+
+## JWT (JSON Web Token) Debugger & Decoder
+
+URL: https://minime.blindmonk.in/tools/jwt-debugger
+Category: Security & Crypto
+Description: Inspect JWT header, payload, expiration times, and verify secret signatures client-side.
+Keywords: JWT, Token, Decode, Inspect, Security, Auth
+
+## Base32 & Base58 Encoder / Decoder
+
+URL: https://minime.blindmonk.in/tools/base32-58
+Category: Security & Crypto
+Description: Encode and decode Base32 and Bitcoin-style Base58 string representations.
+Keywords: Base32, Base58, Encode, Decode, Crypto, Bitcoin
+
+## Hex to ASCII / ASCII to Hex Converter
+
+URL: https://minime.blindmonk.in/tools/hex-ascii
+Category: Security & Crypto
+Description: Convert hexadecimal string bytes into readable ASCII text and vice versa.
+Keywords: Hex, ASCII, Convert, Bytes, Encoding
+
+## Binary Translator
+
+URL: https://minime.blindmonk.in/tools/binary-translator
+Category: Security & Crypto
+Description: Translate plain text strings to binary 01010101 streams and back.
+Keywords: Binary, Text, Translate, 0101, Convert, Bytes
+
+## Morse Code Translator
+
+URL: https://minime.blindmonk.in/tools/morse-code
+Category: Security & Crypto
+Description: Translate text to Morse code dots and dashes with real-time audio beep playback.
+Keywords: Morse, Code, Audio, Playback, Translate, Beep
+
+## RSA Key Pair Generator
+
+URL: https://minime.blindmonk.in/tools/rsa-gen
+Category: Security & Crypto
+Description: Generate 1024-bit, 2048-bit, or 4096-bit RSA public and private key pairs via Web Crypto API.
+Keywords: RSA, Key, Public, Private, Crypto, Security, Generate
+
+## X.509 SSL Certificate Decoder
+
+URL: https://minime.blindmonk.in/tools/x509-decoder
+Category: Security & Crypto
+Description: Inspect PEM SSL certificates, subject names, issuer details, validity dates, and fingerprint hashes.
+Keywords: X509, SSL, Certificate, PEM, Inspect, Security
+
+## HMAC Generator
+
+URL: https://minime.blindmonk.in/tools/hmac-gen
+Category: Security & Crypto
+Description: Compute Hash-based Message Authentication Codes (HMAC-SHA256, HMAC-SHA512) with custom secret keys.
+Keywords: HMAC, Hash, Secret, SHA256, SHA512, Crypto
+
+## UUID / ULID / NanoID Generator
+
+URL: https://minime.blindmonk.in/tools/uuid-gen
+Category: Security & Crypto
+Description: Bulk generate cryptographically secure UUID v4, ULID time-sortable IDs, and NanoIDs.
+Keywords: UUID, ULID, NanoID, Generator, Bulk, Unique ID
+
+## Bcrypt Hash Generator & Verifier
+
+URL: https://minime.blindmonk.in/tools/bcrypt-hasher
+Category: Security & Crypto
+Description: Generate Bcrypt salt hashes with custom round costs and verify passwords against Bcrypt hashes.
+Keywords: Bcrypt, Hash, Verify, Password, Salt, Security
+
+## Unix Epoch Timestamp Converter
+
+URL: https://minime.blindmonk.in/tools/epoch-converter
+Category: Date, Time & Math
+Description: Live current epoch counter, convert timestamps to human dates, and translate dates to Unix timestamps.
+Keywords: Unix, Epoch, Timestamp, Date, Time, Convert
+
+## Timezone Meeting Planner
+
+URL: https://minime.blindmonk.in/tools/timezone-planner
+Category: Date, Time & Math
+Description: Compare multiple global city timezones side-by-side to find optimal cross-border meeting slots.
+Keywords: Timezone, Meeting, Planner, UTC, Time, Global
+
+## Cron Expression Parser & Builder
+
+URL: https://minime.blindmonk.in/tools/cron-parser
+Category: Date, Time & Math
+Description: Visual builder for 5-part cron schedules with human-readable explanations and upcoming run times.
+Keywords: Cron, Schedule, Parser, Builder, Time, Job
+
+## Countdown Timer & Stopwatch
+
+URL: https://minime.blindmonk.in/tools/timer-stopwatch
+Category: Date, Time & Math
+Description: Precision countdown timer with audio alarms, lap timer stopwatch, and productivity interval presets.
+Keywords: Timer, Stopwatch, Countdown, Lap, Alarm, Clock
+
+## Percentage & Ratio Calculator
+
+URL: https://minime.blindmonk.in/tools/percentage-calc
+Category: Date, Time & Math
+Description: Calculate percentage changes, margins, discounts, tax additions, and proportion ratios easily.
+Keywords: Percentage, Ratio, Calculator, Math, Margin, Tax
+
+## Number Base Converter
+
+URL: https://minime.blindmonk.in/tools/number-base
+Category: Date, Time & Math
+Description: Convert numbers seamlessly between Decimal, Hexadecimal, Octal, and Binary representations.
+Keywords: Number, Base, Decimal, Hex, Octal, Binary, Convert
+
+## Unit Converter Suite
+
+URL: https://minime.blindmonk.in/tools/unit-converter
+Category: Date, Time & Math
+Description: Convert units for length, weight, temperature, data storage size, speed, and pressure.
+Keywords: Unit, Converter, Length, Weight, Temperature, Data, Speed
+
+## Subnet / CIDR Calculator
+
+URL: https://minime.blindmonk.in/tools/subnet-calc
+Category: Date, Time & Math
+Description: IPv4 and IPv6 subnet mask calculator showing network ID, broadcast IP, host range, and total IPs.
+Keywords: Subnet, CIDR, IP, IPv4, IPv6, Network, Calculator
+
+## Aspect Ratio Calculator
+
+URL: https://minime.blindmonk.in/tools/aspect-ratio-calc
+Category: Date, Time & Math
+Description: Calculate missing dimensions for 16:9, 4:3, 1:1, or custom aspect ratio dimensions for design and video.
+Keywords: Aspect Ratio, Dimensions, 16:9, Video, Design, Calculator
+
+## Color Converter & Picker
+
+URL: https://minime.blindmonk.in/tools/color-converter
+Category: Date, Time & Math
+Description: Convert color codes between HEX, RGB, HSL, CMYK, and modern OKLCH formats with visual picker.
+Keywords: Color, Picker, HEX, RGB, HSL, CMYK, OKLCH, Convert
+
+## PDF Merger & Splitter
+
+URL: https://minime.blindmonk.in/tools/pdf-merge-split
+Category: Documents & PDF
+Description: Combine multiple PDF files into one master document or split specific page ranges into individual PDFs.
+Keywords: PDF, Merge, Split, Combine, Pages, Document
+
+## PDF Page Rotator & Organizer
+
+URL: https://minime.blindmonk.in/tools/pdf-page-rotate
+Category: Documents & PDF
+Description: Drag-and-drop page organizer to rotate individual pages (90°/180°), delete pages, or reorder page sequences.
+Keywords: PDF, Rotate, Reorder, Organize, Pages, Document
+
+## PDF to Images / Images to PDF Converter
+
+URL: https://minime.blindmonk.in/tools/pdf-to-from-images
+Category: Documents & PDF
+Description: Export PDF pages as crisp PNG/JPG image files, or bundle a folder of photo images into a single PDF.
+Keywords: PDF, Images, PNG, JPG, Convert, Bundle
+
+## PDF Watermarker
+
+URL: https://minime.blindmonk.in/tools/pdf-watermarker
+Category: Documents & PDF
+Description: Stamp customized text or confidential diagonal watermark labels across PDF document pages.
+Keywords: PDF, Watermark, Stamp, Confidential, Label
+
+## PDF Text & Image Redactor
+
+URL: https://minime.blindmonk.in/tools/pdf-redactor
+Category: Documents & PDF
+Description: Black out sensitive personal text, financial numbers, or photos securely from PDF documents.
+Keywords: PDF, Redact, Blackout, Secure, Privacy, Hide
+
+## Markdown to PDF / HTML to PDF Exporter
+
+URL: https://minime.blindmonk.in/tools/markdown-pdf-exporter
+Category: Documents & PDF
+Description: Render Markdown notes or HTML markup into clean print-formatted PDF documents.
+Keywords: Markdown, HTML, PDF, Export, Print, Document
+
+## Spreadsheet Viewer (Excel / CSV / ODS)
+
+URL: https://minime.blindmonk.in/tools/spreadsheet-viewer
+Category: Documents & PDF
+Description: Inspect and search tabular data in Excel (.xlsx), CSV, and ODS spreadsheet files locally in-browser.
+Keywords: Spreadsheet, Excel, CSV, ODS, View, Table, XLSX
+
+## Resume / CV Builder Text Parser
+
+URL: https://minime.blindmonk.in/tools/resume-parser
+Category: Documents & PDF
+Description: Parse resume text, analyze keyword matches against job descriptions, and extract formatting suggestions.
+Keywords: Resume, CV, Parser, Keywords, Job, Match, Career
+
+## Interactive Resume Builder
+
+URL: https://minime.blindmonk.in/tools/resume-builder
+Category: Documents & PDF
+Description: Full-featured standard resume builder with structured form sections, theme styling, and PDF print export.
+Keywords: Resume, Builder, CV, Career, PDF, Job, Templates
+
+## CSS Gradient Generator
+
+URL: https://minime.blindmonk.in/tools/css-gradient
+Category: Design & CSS
+Description: Visual gradient builder for linear, radial, and mesh gradients with ready CSS output.
+Keywords: CSS, Gradient, Linear, Radial, Mesh, Design, Generator
+
+## CSS Box Shadow Generator
+
+URL: https://minime.blindmonk.in/tools/css-shadow
+Category: Design & CSS
+Description: Build layered box shadows, drop shadows, and glow effects with live visual feedback.
+Keywords: CSS, Box Shadow, Glow, Drop Shadow, Design, Generator
+
+## CSS Border Radius Visualizer
+
+URL: https://minime.blindmonk.in/tools/border-radius
+Category: Design & CSS
+Description: Interactive visualizer for complex multi-corner 8-point percentage border radius shapes.
+Keywords: CSS, Border Radius, Corners, Shape, Visualizer
+
+## Glassmorphism & Neumorphism CSS Generator
+
+URL: https://minime.blindmonk.in/tools/glass-neumorphism
+Category: Design & CSS
+Description: Generate modern frosted glass and soft extruded neumorphic CSS UI component styles.
+Keywords: Glassmorphism, Neumorphism, CSS, UI, Frosted Glass, Design
+
+## SVG Blob & Organic Shape Generator
+
+URL: https://minime.blindmonk.in/tools/svg-blob
+Category: Design & CSS
+Description: Generate smooth organic vector SVG blob shapes with randomness controls and SVG code copy.
+Keywords: SVG, Blob, Organic, Shape, Vector, Generator
+
+## Cubic-Bezier Easing Animation Generator
+
+URL: https://minime.blindmonk.in/tools/cubic-bezier
+Category: Design & CSS
+Description: Interactive bezier curve handle editor with side-by-side transition preview and cubic-bezier CSS snippet.
+Keywords: Cubic Bezier, Easing, CSS, Animation, Transition, Curve
+
+## WCAG Color Contrast Checker
+
+URL: https://minime.blindmonk.in/tools/wcag-contrast
+Category: Design & CSS
+Description: Check foreground and background color combinations against WCAG 2.1 AA/AAA accessibility standards.
+Keywords: WCAG, Contrast, Accessibility, Color, AA, AAA, Checker
+
+## CSS Flexbox & Grid Playground
+
+URL: https://minime.blindmonk.in/tools/flexbox-grid
+Category: Design & CSS
+Description: Interactive visual layout builder to test CSS Flexbox alignments and CSS Grid template columns.
+Keywords: Flexbox, Grid, CSS, Layout, Playground, Design
+
+## What Is My IP & Browser Inspector
+
+URL: https://minime.blindmonk.in/tools/what-is-my-ip
+Category: Network & Web
+Description: Displays public IP, local network capabilities, browser user agent details, and HTTP headers.
+Keywords: IP, Lookup, Headers, User Agent, Network, My IP
+
+## DNS Record Lookup
+
+URL: https://minime.blindmonk.in/tools/dns-lookup
+Category: Network & Web
+Description: Query domain A, AAAA, MX, TXT, NS, and CNAME DNS records via Web DNS APIs.
+Keywords: DNS, Lookup, MX, TXT, A Record, Domain, Network
+
+## URL Parser & Inspector
+
+URL: https://minime.blindmonk.in/tools/url-parser
+Category: Network & Web
+Description: Break down complex URLs into protocol, hostname, port, pathname, search params table, and hash.
+Keywords: URL, Parser, Inspector, Host, Params, Query
+
+## HTTP Status Code Reference Guide
+
+URL: https://minime.blindmonk.in/tools/http-status-guide
+Category: Network & Web
+Description: Searchable directory of all HTTP status codes (2xx, 3xx, 4xx, 5xx) with descriptions and fixes.
+Keywords: HTTP, Status Code, Reference, 404, 500, 200, Guide
+
+## User-Agent Parser
+
+URL: https://minime.blindmonk.in/tools/user-agent-parser
+Category: Network & Web
+Description: Decode browser user-agent strings to identify browser family, operating system, device type, and engine.
+Keywords: User-Agent, Browser, OS, Device, Decode, Inspector
+
+## Robots.txt & Sitemap Validator
+
+URL: https://minime.blindmonk.in/tools/robots-sitemap-validator
+Category: Network & Web
+Description: Parse robots.txt rules and XML sitemap URLs for crawl errors, disallow blocks, and broken links.
+Keywords: Robots, Sitemap, SEO, Validator, Crawl, XML
+
+## Open Graph (OG) Meta Tag Inspector
+
+URL: https://minime.blindmonk.in/tools/open-graph-inspector
+Category: Network & Web
+Description: Preview how website links look when shared on Twitter/X, Facebook, LinkedIn, and Discord social cards.
+Keywords: Open Graph, OG, Social, Meta, Preview, Card, Twitter
+
+## HTML Meta Tags Generator
+
+URL: https://minime.blindmonk.in/tools/meta-tags-gen
+Category: Network & Web
+Description: Generate SEO-friendly HTML meta title, description, viewport, robots, and social share tags.
+Keywords: Meta, Tags, SEO, HTML, Title, Description, Generator
+
+## Clicks Per Second (CPS) & Reaction Time Test
+
+URL: https://minime.blindmonk.in/tools/cps-reaction-test
+Category: Productivity & Fun
+Description: Benchmark your mouse click speed (CPS) and visual reaction time in milliseconds.
+Keywords: CPS, Click, Reaction, Benchmark, Speed, Test
+
+## Kanban / Sticky Notes Board
+
+URL: https://minime.blindmonk.in/tools/kanban-board
+Category: Productivity & Fun
+Description: In-browser local storage task management board with drag-and-drop columns and color sticky notes.
+Keywords: Kanban, Sticky Notes, Task, Board, Productivity, Notes
+

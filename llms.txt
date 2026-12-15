@@ -1,0 +1,129 @@
+# Minimi Tools
+
+> Minimi is a collection of 100+ free, browser-based developer, PDF, image, audio/video, security, design, and productivity tools. Files and text are processed locally in the browser whenever possible.
+
+## Main pages
+
+- [Minimi Tools homepage](https://minime.blindmonk.in/): Browse all tools and search by task.
+- [Sitemap](https://minime.blindmonk.in/sitemap.xml): Complete machine-readable list of public pages.
+- [Full AI-readable tool catalog](https://minime.blindmonk.in/llms-full.txt): Detailed descriptions and URLs for every tool.
+
+## Tool pages
+
+- [HTML Compiler & Live Preview](https://minime.blindmonk.in/tools/html-compiler): Write, compile, and live preview HTML, CSS, and JS code directly in browser with isolated sandbox.
+- [Markdown Compiler & Preview](https://minime.blindmonk.in/tools/md-compiler): Compile and render Markdown text to styled HTML live preview with table, code block, and list support.
+- [JS / Script Code Runner](https://minime.blindmonk.in/tools/code-compiler): Execute JavaScript & script snippets in a safe client-side environment with captured console output logs.
+- [JSON Formatter & Tree](https://minime.blindmonk.in/tools/json-formatter): Format, validate, minify, and visually inspect JSON structures with error highlighting.
+- [Base64 Encoder / Decoder](https://minime.blindmonk.in/tools/base64): Encode plain text or binary string data to Base64 and decode Base64 back to plain text.
+- [QR Code Generator](https://minime.blindmonk.in/tools/qr-gen): Generate high-resolution SVG/Canvas QR codes with custom colors, custom module shapes, logo overlay, and background tinting.
+- [Regex Tester & Evaluator](https://minime.blindmonk.in/tools/regex-tester): Test regular expressions in real time against sample strings with match highlighting and capture group breakdowns.
+- [Crypto Hash Generator](https://minime.blindmonk.in/tools/hash-gen): Generate SHA-256, SHA-512, SHA-1, and MD5 cryptographic digests instantly via Web Crypto API.
+- [Password & Entropy Generator](https://minime.blindmonk.in/tools/pass-gen): Create cryptographically strong passwords with custom length slider, character toggles, bit entropy score, and crack time analysis.
+- [PDF Swiss Army Knife & Utilities](https://minime.blindmonk.in/tools/pdf-tools): Complete client-side PDF processing suite: Compress, Convert (Word/Excel/Images), Merge/Split/Rotate, Edit/Watermark/Redact, Fill & Sign, AI Chat Assistant, and Camera Scanner.
+- [Invoice Generator](https://minime.blindmonk.in/tools/invoice-generator): Create, customize, save, and print professional invoices. Everything stays on your device.
+- [Image Compressor](https://minime.blindmonk.in/tools/img-compress): JPEG, PNG, WebP, AVIF compression with target file size sliders and side-by-side quality preview.
+- [Image Format Converter](https://minime.blindmonk.in/tools/img-convert): Convert images instantly between PNG, JPG, WebP, AVIF, BMP, TIFF, and GIF formats client-side.
+- [Resolution & Image Resizer](https://minime.blindmonk.in/tools/img-resize): Resize image dimensions by exact pixel width/height or dynamic percentage scaling.
+- [Image Cropper & Rotator](https://minime.blindmonk.in/tools/img-crop): Crop standard aspect ratios (1:1, 16:9, 4:3), flip horizontally/vertically, and rotate freely.
+- [Image Morpher / Blender](https://minime.blindmonk.in/tools/img-blend): Blend two images using opacity sliders or overlay vibrant gradient masks and blend modes.
+- [SVG to PNG/JPEG Converter](https://minime.blindmonk.in/tools/svg-convert): Rasterize scalable vector graphics (SVG) into crisp high-resolution PNG or JPEG images.
+- [Favicon Generator](https://minime.blindmonk.in/tools/favicon-gen): Generate multi-resolution favicons (16x16, 32x32, 180x180, ICO) with ready HTML web snippet tags.
+- [Color Palette Extracted from Image](https://minime.blindmonk.in/tools/palette-extract): Extract dominant color palettes with HEX/RGB codes and copy color schemes in one click.
+- [Image Background Remover](https://minime.blindmonk.in/tools/bg-remove): Client-side background isolation and cutout tool with chroma-key and magic wand precision.
+- [Watermark Adder](https://minime.blindmonk.in/tools/watermark-add): Stamp custom text or logo image watermarks across single photos or batches of images.
+- [GIF Maker / Editor](https://minime.blindmonk.in/tools/gif-maker): Combine animated frame sequences, adjust frame delays, optimize palette, and extract frames.
+- [Image Metadata (EXIF) Viewer & Stripper](https://minime.blindmonk.in/tools/exif-viewer): Inspect camera model, aperture, shutter speed, GPS location, and scrub sensitive metadata.
+- [ASCII Art Generator](https://minime.blindmonk.in/tools/ascii-art): Convert photos and graphics into customizable text-based character art grids.
+- [Pixel Art Maker / Editor](https://minime.blindmonk.in/tools/pixel-art): Draw 8-bit and 16-bit retro pixel art on custom grid canvases with color swatches and PNG export.
+- [Image Blur / Pixelate Tool](https://minime.blindmonk.in/tools/img-blur): Obfuscate sensitive information, faces, or credentials on screenshots using blur and pixelation brushes.
+- [Video Compressor](https://minime.blindmonk.in/tools/video-compress): Reduce MP4, MOV, and WebM video file sizes directly in-browser using client-side compression canvas.
+- [Video Format Converter](https://minime.blindmonk.in/tools/video-convert): Shift video formats between MP4, WebM, AVI, and MOV for maximum web and device compatibility.
+- [Video to GIF Converter](https://minime.blindmonk.in/tools/video-gif): Select exact video clip timestamps and convert video segments into lightweight animated GIFs.
+- [Video Trimmer & Cutter](https://minime.blindmonk.in/tools/video-trim): Trim start and end time limits of video tracks and export precise clips.
+- [Audio Compressor](https://minime.blindmonk.in/tools/audio-compress): Compress MP3, WAV, and AAC bitrate quality to lower file size while keeping clear fidelity.
+- [Audio Format Converter](https://minime.blindmonk.in/tools/audio-convert): Convert sound files between WAV, MP3, FLAC, OGG, and AAC formats.
+- [Song / Audio Cutter & Ringtone Maker](https://minime.blindmonk.in/tools/audio-cut): Trim audio tracks with waveform editor preview, create custom ringtones, and export trimmed audio.
+- [Audio Pitch & Speed Changer](https://minime.blindmonk.in/tools/pitch-speed): Adjust playback speed/tempo independent of pitch, or shift key pitch without affecting speed.
+- [Tone / Frequency Generator](https://minime.blindmonk.in/tools/tone-gen): Generate continuous sine, square, sawtooth, and triangle audio frequencies with precise Hz control.
+- [Instrument Tuner](https://minime.blindmonk.in/tools/instrument-tuner): Tune guitars, violins, and instruments in real time using microphone input and Web Audio pitch detection.
+- [Metronome Utility](https://minime.blindmonk.in/tools/metronome): Visual beat pendulum and audio click track for musicians with customizable BPM and time signatures.
+- [Audio Volume Booster](https://minime.blindmonk.in/tools/volume-booster): Amplify low decibel quiet audio and video tracks up to 500% with gain control and distortion limiter.
+- [Video Frame Extractor](https://minime.blindmonk.in/tools/video-frame-extract): Extract crisp high-resolution PNG image frames from video files at specified timestamps or frame intervals.
+- [SQL Formatter & Minifier](https://minime.blindmonk.in/tools/sql-format): Beautify, indent, uppercase SQL keywords, and minify complex database queries.
+- [HTML Formatter & Minifier](https://minime.blindmonk.in/tools/html-format): Beautify nested HTML code structures with clean indentation or compress whitespace into minified HTML.
+- [CSS / SCSS / LESS Formatter & Minifier](https://minime.blindmonk.in/tools/css-format): Structure stylesheets with clean indentation or minify CSS rulesets for maximum web loading speed.
+- [JavaScript / TypeScript Minifier & Beautifier](https://minime.blindmonk.in/tools/js-minifier): Minify JS/TS code by stripping comments and white space, or format obfuscated code cleanly.
+- [XML Formatter & Tree Viewer](https://minime.blindmonk.in/tools/xml-viewer): Format raw XML documents into collapsible tree views with syntax validation.
+- [YAML to JSON / JSON to YAML Converter](https://minime.blindmonk.in/tools/yaml-json): Seamless bidirectional conversion between YAML configuration files and JSON objects.
+- [JSON to CSV / CSV to JSON Converter](https://minime.blindmonk.in/tools/json-csv): Convert JSON arrays to tabular CSV files and flatten structured CSV rows into JSON objects.
+- [JSON to Type Definitions](https://minime.blindmonk.in/tools/json-types): Generate TypeScript interfaces, Go structs, Python Pydantic models, or Java POJOs from JSON objects.
+- [Markdown Live Preview Editor](https://minime.blindmonk.in/tools/markdown-editor): Split-pane Markdown notes editor with live side-by-side HTML preview and quick syntax bar.
+- [LaTeX Editor & Compiler](https://minime.blindmonk.in/tools/latex-editor): In-browser LaTeX document editor with predefined resume templates, live compiled preview, and print/PDF export.
+- [cURL to Code Converter](https://minime.blindmonk.in/tools/curl-converter): Convert cURL terminal commands into Fetch API, Axios, Python Requests, PHP, or Go code snippets.
+- [GraphQL Query Validator & Formatter](https://minime.blindmonk.in/tools/graphql-validator): Validate GraphQL syntax, check query depth, format query blocks, and extract variables.
+- [TOML to JSON / JSON to TOML Converter](https://minime.blindmonk.in/tools/toml-json): Convert TOML config files (Cargo.toml, pyproject.toml) to JSON and back instantly.
+- [Plist (Apple XML) to JSON Converter](https://minime.blindmonk.in/tools/plist-json): Parse Apple Property List (.plist) XML files into easy JSON data objects.
+- [SQL Schema Visualizer](https://minime.blindmonk.in/tools/sql-schema-visualizer): Render database CREATE TABLE statements into interactive ER diagram tables with foreign key relationship lines.
+- [Text Diff / Compare Checker](https://minime.blindmonk.in/tools/text-diff): Side-by-side or inline text comparison highlighting insertions, deletions, and modified lines.
+- [String Case Converter](https://minime.blindmonk.in/tools/case-converter): Transform strings into camelCase, snake_case, PascalCase, kebab-case, UPPERCASE, and lowercase.
+- [Line Sort & Deduplicator](https://minime.blindmonk.in/tools/line-sort-dedupe): Sort lines alphabetically or numerically, remove duplicate entries, and scrub empty lines.
+- [Text Inspector & Counter](https://minime.blindmonk.in/tools/text-inspector): Live character count, word count, sentence count, line count, and estimated reading time calculator.
+- [HTML Entity Encoder / Decoder](https://minime.blindmonk.in/tools/html-entity): Convert special characters into HTML entities (&lt;, &gt;, &amp;) and decode entities back to plain text.
+- [URL Encoder / Decoder](https://minime.blindmonk.in/tools/url-encoder): Encode parameters safely into percent-encoded URL strings and decode query parameters.
+- [Backslash Escape / Unescape Tool](https://minime.blindmonk.in/tools/backslash-escape): Escape quotes, newlines, and special characters for JS, JSON, and regex strings.
+- [Lorem Ipsum / Placeholder Text Generator](https://minime.blindmonk.in/tools/lorem-ipsum): Generate paragraphs, sentences, bullet lists, or word counts of classic placeholder text.
+- [Find and Replace Regex Tool](https://minime.blindmonk.in/tools/find-replace-regex): Perform powerful search and replace operations across multiline text blocks using Regular Expressions.
+- [Slugify Tool](https://minime.blindmonk.in/tools/slugify): Convert titles and phrases into clean, lowercased, URL-safe permalink slugs.
+- [Text Reverse / Flip Generator](https://minime.blindmonk.in/tools/text-reverse): Reverse string character order, flip text upside down, or mirror text backwards.
+- [CSV to Markdown Table Converter](https://minime.blindmonk.in/tools/csv-markdown-table): Convert raw CSV comma-delimited data into formatted Markdown table syntax.
+- [JWT (JSON Web Token) Debugger & Decoder](https://minime.blindmonk.in/tools/jwt-debugger): Inspect JWT header, payload, expiration times, and verify secret signatures client-side.
+- [Base32 & Base58 Encoder / Decoder](https://minime.blindmonk.in/tools/base32-58): Encode and decode Base32 and Bitcoin-style Base58 string representations.
+- [Hex to ASCII / ASCII to Hex Converter](https://minime.blindmonk.in/tools/hex-ascii): Convert hexadecimal string bytes into readable ASCII text and vice versa.
+- [Binary Translator](https://minime.blindmonk.in/tools/binary-translator): Translate plain text strings to binary 01010101 streams and back.
+- [Morse Code Translator](https://minime.blindmonk.in/tools/morse-code): Translate text to Morse code dots and dashes with real-time audio beep playback.
+- [RSA Key Pair Generator](https://minime.blindmonk.in/tools/rsa-gen): Generate 1024-bit, 2048-bit, or 4096-bit RSA public and private key pairs via Web Crypto API.
+- [X.509 SSL Certificate Decoder](https://minime.blindmonk.in/tools/x509-decoder): Inspect PEM SSL certificates, subject names, issuer details, validity dates, and fingerprint hashes.
+- [HMAC Generator](https://minime.blindmonk.in/tools/hmac-gen): Compute Hash-based Message Authentication Codes (HMAC-SHA256, HMAC-SHA512) with custom secret keys.
+- [UUID / ULID / NanoID Generator](https://minime.blindmonk.in/tools/uuid-gen): Bulk generate cryptographically secure UUID v4, ULID time-sortable IDs, and NanoIDs.
+- [Bcrypt Hash Generator & Verifier](https://minime.blindmonk.in/tools/bcrypt-hasher): Generate Bcrypt salt hashes with custom round costs and verify passwords against Bcrypt hashes.
+- [Unix Epoch Timestamp Converter](https://minime.blindmonk.in/tools/epoch-converter): Live current epoch counter, convert timestamps to human dates, and translate dates to Unix timestamps.
+- [Timezone Meeting Planner](https://minime.blindmonk.in/tools/timezone-planner): Compare multiple global city timezones side-by-side to find optimal cross-border meeting slots.
+- [Cron Expression Parser & Builder](https://minime.blindmonk.in/tools/cron-parser): Visual builder for 5-part cron schedules with human-readable explanations and upcoming run times.
+- [Countdown Timer & Stopwatch](https://minime.blindmonk.in/tools/timer-stopwatch): Precision countdown timer with audio alarms, lap timer stopwatch, and productivity interval presets.
+- [Percentage & Ratio Calculator](https://minime.blindmonk.in/tools/percentage-calc): Calculate percentage changes, margins, discounts, tax additions, and proportion ratios easily.
+- [Number Base Converter](https://minime.blindmonk.in/tools/number-base): Convert numbers seamlessly between Decimal, Hexadecimal, Octal, and Binary representations.
+- [Unit Converter Suite](https://minime.blindmonk.in/tools/unit-converter): Convert units for length, weight, temperature, data storage size, speed, and pressure.
+- [Subnet / CIDR Calculator](https://minime.blindmonk.in/tools/subnet-calc): IPv4 and IPv6 subnet mask calculator showing network ID, broadcast IP, host range, and total IPs.
+- [Aspect Ratio Calculator](https://minime.blindmonk.in/tools/aspect-ratio-calc): Calculate missing dimensions for 16:9, 4:3, 1:1, or custom aspect ratio dimensions for design and video.
+- [Color Converter & Picker](https://minime.blindmonk.in/tools/color-converter): Convert color codes between HEX, RGB, HSL, CMYK, and modern OKLCH formats with visual picker.
+- [PDF Merger & Splitter](https://minime.blindmonk.in/tools/pdf-merge-split): Combine multiple PDF files into one master document or split specific page ranges into individual PDFs.
+- [PDF Page Rotator & Organizer](https://minime.blindmonk.in/tools/pdf-page-rotate): Drag-and-drop page organizer to rotate individual pages (90°/180°), delete pages, or reorder page sequences.
+- [PDF to Images / Images to PDF Converter](https://minime.blindmonk.in/tools/pdf-to-from-images): Export PDF pages as crisp PNG/JPG image files, or bundle a folder of photo images into a single PDF.
+- [PDF Watermarker](https://minime.blindmonk.in/tools/pdf-watermarker): Stamp customized text or confidential diagonal watermark labels across PDF document pages.
+- [PDF Text & Image Redactor](https://minime.blindmonk.in/tools/pdf-redactor): Black out sensitive personal text, financial numbers, or photos securely from PDF documents.
+- [Markdown to PDF / HTML to PDF Exporter](https://minime.blindmonk.in/tools/markdown-pdf-exporter): Render Markdown notes or HTML markup into clean print-formatted PDF documents.
+- [Spreadsheet Viewer (Excel / CSV / ODS)](https://minime.blindmonk.in/tools/spreadsheet-viewer): Inspect and search tabular data in Excel (.xlsx), CSV, and ODS spreadsheet files locally in-browser.
+- [Resume / CV Builder Text Parser](https://minime.blindmonk.in/tools/resume-parser): Parse resume text, analyze keyword matches against job descriptions, and extract formatting suggestions.
+- [Interactive Resume Builder](https://minime.blindmonk.in/tools/resume-builder): Full-featured standard resume builder with structured form sections, theme styling, and PDF print export.
+- [CSS Gradient Generator](https://minime.blindmonk.in/tools/css-gradient): Visual gradient builder for linear, radial, and mesh gradients with ready CSS output.
+- [CSS Box Shadow Generator](https://minime.blindmonk.in/tools/css-shadow): Build layered box shadows, drop shadows, and glow effects with live visual feedback.
+- [CSS Border Radius Visualizer](https://minime.blindmonk.in/tools/border-radius): Interactive visualizer for complex multi-corner 8-point percentage border radius shapes.
+- [Glassmorphism & Neumorphism CSS Generator](https://minime.blindmonk.in/tools/glass-neumorphism): Generate modern frosted glass and soft extruded neumorphic CSS UI component styles.
+- [SVG Blob & Organic Shape Generator](https://minime.blindmonk.in/tools/svg-blob): Generate smooth organic vector SVG blob shapes with randomness controls and SVG code copy.
+- [Cubic-Bezier Easing Animation Generator](https://minime.blindmonk.in/tools/cubic-bezier): Interactive bezier curve handle editor with side-by-side transition preview and cubic-bezier CSS snippet.
+- [WCAG Color Contrast Checker](https://minime.blindmonk.in/tools/wcag-contrast): Check foreground and background color combinations against WCAG 2.1 AA/AAA accessibility standards.
+- [CSS Flexbox & Grid Playground](https://minime.blindmonk.in/tools/flexbox-grid): Interactive visual layout builder to test CSS Flexbox alignments and CSS Grid template columns.
+- [What Is My IP & Browser Inspector](https://minime.blindmonk.in/tools/what-is-my-ip): Displays public IP, local network capabilities, browser user agent details, and HTTP headers.
+- [DNS Record Lookup](https://minime.blindmonk.in/tools/dns-lookup): Query domain A, AAAA, MX, TXT, NS, and CNAME DNS records via Web DNS APIs.
+- [URL Parser & Inspector](https://minime.blindmonk.in/tools/url-parser): Break down complex URLs into protocol, hostname, port, pathname, search params table, and hash.
+- [HTTP Status Code Reference Guide](https://minime.blindmonk.in/tools/http-status-guide): Searchable directory of all HTTP status codes (2xx, 3xx, 4xx, 5xx) with descriptions and fixes.
+- [User-Agent Parser](https://minime.blindmonk.in/tools/user-agent-parser): Decode browser user-agent strings to identify browser family, operating system, device type, and engine.
+- [Robots.txt & Sitemap Validator](https://minime.blindmonk.in/tools/robots-sitemap-validator): Parse robots.txt rules and XML sitemap URLs for crawl errors, disallow blocks, and broken links.
+- [Open Graph (OG) Meta Tag Inspector](https://minime.blindmonk.in/tools/open-graph-inspector): Preview how website links look when shared on Twitter/X, Facebook, LinkedIn, and Discord social cards.
+- [HTML Meta Tags Generator](https://minime.blindmonk.in/tools/meta-tags-gen): Generate SEO-friendly HTML meta title, description, viewport, robots, and social share tags.
+- [Clicks Per Second (CPS) & Reaction Time Test](https://minime.blindmonk.in/tools/cps-reaction-test): Benchmark your mouse click speed (CPS) and visual reaction time in milliseconds.
+- [Kanban / Sticky Notes Board](https://minime.blindmonk.in/tools/kanban-board): In-browser local storage task management board with drag-and-drop columns and color sticky notes.
+
+## Usage
+
+Use each tool page URL for the canonical description of a tool. Minimi tools run client-side and do not require an account.
